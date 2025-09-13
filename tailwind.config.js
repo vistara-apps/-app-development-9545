@@ -17,13 +17,13 @@ export default {
         'md': '12px',
         'sm': '8px',
       },
-      boxShadow: {
-        'card': '0 10px 30px hsla(200, 80%, 50%, 0.1)',
-      },
       spacing: {
         'lg': '24px',
         'md': '16px',
         'sm': '8px',
+      },
+      boxShadow: {
+        'card': '0 10px 30px hsla(200, 80%, 50%, 0.1)',
       },
       animation: {
         'fade-in': 'fadeIn 0.3s ease-in-out',
@@ -35,8 +35,8 @@ export default {
           '100%': { opacity: '1' },
         },
         slideUp: {
-          '0%': { transform: 'translateY(20px)', opacity: '0' },
-          '100%': { transform: 'translateY(0)', opacity: '1' },
+          '0%': { opacity: '0', transform: 'translateY(10px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
         },
       },
     },
